@@ -1,0 +1,182 @@
+[
+  {
+    "name": "막치기",
+    "type": "노말",
+    "category": "물리",
+    "power": 40
+  },
+  {
+    "name": "연속뺨치기",
+    "type": "노말",
+    "category": "물리",
+    "power": 15
+  },
+  {
+    "name": "누르기",
+    "type": "노말",
+    "category": "물리",
+    "power": 85
+  },
+  {
+    "name": "물대포",
+    "type": "물",
+    "category": "특수",
+    "power": 40
+  },
+  {
+    "name": "하이드로펌프",
+    "type": "물",
+    "category": "특수",
+    "power": 110
+  },
+  {
+    "name": "파도타기",
+    "type": "물",
+    "category": "특수",
+    "power": 90
+  },
+  {
+    "name": "냉동빔",
+    "type": "얼음",
+    "category": "특수",
+    "power": 90
+  },
+  {
+    "name": "눈보라",
+    "type": "얼음",
+    "category": "특수",
+    "power": 110
+  },
+  {
+    "name": "거품광선",
+    "type": "물",
+    "category": "특수",
+    "power": 65
+  },
+  {
+    "name": "파괴광선",
+    "type": "노말",
+    "category": "특수",
+    "power": 150
+  },
+  {
+    "name": "사이코키네시스",
+    "type": "에스퍼",
+    "category": "특수",
+    "power": 90
+  },
+  {
+    "name": "칼바람",
+    "type": "노말",
+    "category": "특수",
+    "power": 80
+  },
+  {
+    "name": "풀베기",
+    "type": "노말",
+    "category": "물리",
+    "power": 50
+  },
+  {
+    "name": "박치기",
+    "type": "노말",
+    "category": "물리",
+    "power": 70
+  },
+  {
+    "name": "몸통박치기",
+    "type": "노말",
+    "category": "물리",
+    "power": 40
+  },
+  {
+    "name": "돌진",
+    "type": "노말",
+    "category": "물리",
+    "power": 90
+  },
+  {
+    "name": "난동부리기",
+    "type": "노말",
+    "category": "물리",
+    "power": 120
+  },
+  {
+    "name": "이판사판태클",
+    "type": "노말",
+    "category": "물리",
+    "power": 120
+  },
+  {
+    "name": "물기",
+    "type": "악",
+    "category": "물리",
+    "power": 60
+  },
+  {
+    "name": "화염방사",
+    "type": "불꽃",
+    "category": "특수",
+    "power": 90
+  },
+  {
+    "name": "바늘미사일",
+    "type": "벌레",
+    "category": "물리",
+    "power": 25
+  },
+  {
+    "name": "폭포오르기",
+    "type": "물",
+    "category": "물리",
+    "power": 80
+  },
+  {
+    "name": "스피드스타",
+    "type": "노말",
+    "category": "특수",
+    "power": 60
+  },
+  {
+    "name": "불꽃세례",
+    "type": "불꽃",
+    "category": "특수",
+    "power": 40
+  },
+  {
+    "name": "괴력",
+    "type": "노말",
+    "category": "물리",
+    "power": 80
+  },
+  {
+    "name": "솔라빔",
+    "type": "풀",
+    "category": "특수",
+    "power": 120
+  },
+  {
+    "name": "회오리불꽃",
+    "type": "불꽃",
+    "category": "특수",
+    "power": 35
+  },
+  {
+    "name": "지진",
+    "type": "땅",
+    "category": "물리",
+    "power": 100
+  },
+  {
+    "name": "구멍파기",
+    "type": "땅",
+    "category": "물리",
+    "power": 80
+  },
+  {
+    "name": "공중날기",
+    "type": "비행",
+    "category": "물리",
+    "power": 90
+  }
+]
