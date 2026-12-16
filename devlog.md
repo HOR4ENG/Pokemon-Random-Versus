@@ -240,3 +240,19 @@
 ### 다음 단계 아이디어
 - 레귤레이션 M-D 포켓몬·기술 데이터 확장
 - 노력치(EV)/성격 보정 입력 옵션 추가 검토
+
+## 2026-12-17 — 데이터 확장 및 최적화 작업
+
+### fetch_top5.py 개선
+- 기존 **15개 슬라이싱 제한 제거**와 전체 싱글 TOP 5 포켓몬(누리레느, 한카리아스, 갑주무사, 히드런, 보만다)의 배울 수 있는 **전체 공격 기술 목록(learnset)** 및 `moves_md.json` 자동 생성 완료.
+- 중복 API 호출을 줄이고 속도를 높이기 위해 로컬 캐시 파일(`data/move_cache.json`) 저장/로드 로직과 진행률 표시(`idx / total` 및 `print(f\"기술 데이터 처리 중: {idx}/{total}\")`) 적용.
+- `battle_random.py`의 `draw_round`에서 각 포켓몬의 실제 `learnset`과 공격 기술 풀의 **교집합**으로만 4개 기술을 추첨하도록 연동 완료. (`random.sample` 기반 교집합 추출)
+
+### 주요 변경 내용
+1. **전체 moves 목록 수집**: `fetch_top5.py` 211~214줄에서 `data.get("moves", [])` 전체 루프로 변경(`[:15]` 슬라이싱 제거).
+2. **캐시 로직 적용**: `load_move_cache()` / `save_move_cache()` 함수 활용, `move_cache` dict을 `build_move_entry(url, move_cache)` 로 전달해 재사용.
+3. **교집합 기반 기술 추첨**: `battle_random.py` `draw_round`에서 `attacker_learnset ∩ attack_moves` 중 `random.sample(..., 4)` 로 4개 기술 선택하도록 연동.
+
+### 다음 단계
+- 캐시 적중율 및 속도 측정 후 추가 최적화 검토.
+- `draw_round` 교집합 로직 단위 테스트 추가.

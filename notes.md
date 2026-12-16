@@ -108,6 +108,17 @@ FileNotFoundError: data/pokemon.json을 찾지 못함
   - 한 라운드에서 4개 기술을 비교하고 바로 고를 수 있어 콘솔 인터페이스가 훨씬 편해진다.
   - 기존 계산 함수를 그대로 재사용하므로 구현 비용이 낮다.
 
+## 2026-12-17 — 로컬 캐시 파일(`data/move_cache.json`) 역할 정리
+
+### move_cache.json의 역할
+- **중복 API 호출 방지**: 이미 내려받은 기술 상세 JSON을 파일로 저장해 두어, 동일 URL에 대해 다시 `fetch_json()` → `urlopen()` 을 호출하지 않고 캐시에서 바로 읽음.
+- **실행 속도 개선**: API 응답을 반복 가져오지 않고 캐시에 저장된 결과를 재사용하므로 대미지 계산 라운드당 네트워크 지연 시간 감소.
+- **원본 응답 보관**: 캐시는 중간 저장소일 뿐 원본 API 응답은 `moves_md.json` 등 최종 출력 파일에 그대로 남김. 필요 시 `load_move_cache()` 로 복원 가능.
+
+### 관련 함수
+- `load_move_cache() -> dict[str, dict]`: 기존 캐시 파일 존재 여부 체크 → 로드
+- `save_move_cache(cache: dict[str, dict]) -> None`: 캐시 저장 (`MOVE_CACHE_PATH = DATA_DIR / "move_cache.json"`)
+
 ## 2026-12-15 — PokéAPI HTTP 403 Forbidden 해결: `Request` 헤더를 담아 `urlopen(req)`으로 요청하기
 
 ### 상황
