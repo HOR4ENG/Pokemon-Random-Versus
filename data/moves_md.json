@@ -636,180 +636,6 @@
     "power": 70
   },
   {
-    "name": "바늘미사일",
-    "type": "벌레",
-    "category": "물리",
-    "power": 25
-  },
-  {
-    "name": "흡혈",
-    "type": "벌레",
-    "category": "물리",
-    "power": 80
-  },
-  {
-    "name": "오물폭탄",
-    "type": "독",
-    "category": "특수",
-    "power": 90
-  },
-  {
-    "name": "구르기",
-    "type": "바위",
-    "category": "물리",
-    "power": 30
-  },
-  {
-    "name": "탁쳐서떨구기",
-    "type": "악",
-    "category": "물리",
-    "power": 65
-  },
-  {
-    "name": "탁류",
-    "type": "물",
-    "category": "특수",
-    "power": 90
-  },
-  {
-    "name": "유턴",
-    "type": "벌레",
-    "category": "물리",
-    "power": 70
-  },
-  {
-    "name": "인파이트",
-    "type": "격투",
-    "category": "물리",
-    "power": 120
-  },
-  {
-    "name": "보복",
-    "type": "악",
-    "category": "물리",
-    "power": 50
-  },
-  {
-    "name": "승부굳히기",
-    "type": "악",
-    "category": "물리",
-    "power": 60
-  },
-  {
-    "name": "기습",
-    "type": "악",
-    "category": "물리",
-    "power": 70
-  },
-  {
-    "name": "악의파동",
-    "type": "악",
-    "category": "특수",
-    "power": 80
-  },
-  {
-    "name": "깜짝베기",
-    "type": "악",
-    "category": "물리",
-    "power": 70
-  },
-  {
-    "name": "시저크로스",
-    "type": "벌레",
-    "category": "물리",
-    "power": 80
-  },
-  {
-    "name": "벌레의야단법석",
-    "type": "벌레",
-    "category": "특수",
-    "power": 90
-  },
-  {
-    "name": "기합구슬",
-    "type": "격투",
-    "category": "특수",
-    "power": 120
-  },
-  {
-    "name": "더스트슈트",
-    "type": "독",
-    "category": "물리",
-    "power": 120
-  },
-  {
-    "name": "벌레먹기",
-    "type": "벌레",
-    "category": "물리",
-    "power": 60
-  },
-  {
-    "name": "더블어택",
-    "type": "노말",
-    "category": "물리",
-    "power": 35
-  },
-  {
-    "name": "베놈쇼크",
-    "type": "독",
-    "category": "특수",
-    "power": 65
-  },
-  {
-    "name": "오물웨이브",
-    "type": "독",
-    "category": "특수",
-    "power": 95
-  },
-  {
-    "name": "벌레의저항",
-    "type": "벌레",
-    "category": "특수",
-    "power": 50
-  },
-  {
-    "name": "얼음숨결",
-    "type": "얼음",
-    "category": "특수",
-    "power": 60
-  },
-  {
-    "name": "드릴라이너",
-    "type": "땅",
-    "category": "물리",
-    "power": 80
-  },
-  {
-    "name": "셸블레이드",
-    "type": "물",
-    "category": "물리",
-    "power": 75
-  },
-  {
-    "name": "바크아웃",
-    "type": "악",
-    "category": "특수",
-    "power": 55
-  },
-  {
-    "name": "만나자마자",
-    "type": "벌레",
-    "category": "물리",
-    "power": 90
-  },
-  {
-    "name": "지옥찌르기",
-    "type": "악",
-    "category": "물리",
-    "power": 80
-  },
-  {
-    "name": "엄습하는일격",
-    "type": "벌레",
-    "category": "물리",
-    "power": 70
-  },
-  {
     "name": "불꽃세례",
     "type": "불꽃",
     "category": "특수",
@@ -864,10 +690,22 @@
     "power": 25
   },
   {
+    "name": "보복",
+    "type": "악",
+    "category": "물리",
+    "power": 50
+  },
+  {
     "name": "플레어드라이브",
     "type": "불꽃",
     "category": "물리",
     "power": 120
+  },
+  {
+    "name": "악의파동",
+    "type": "악",
+    "category": "특수",
+    "power": 80
   },
   {
     "name": "러스터캐논",
@@ -882,6 +720,12 @@
     "power": 80
   },
   {
+    "name": "벌레먹기",
+    "type": "벌레",
+    "category": "물리",
+    "power": 60
+  },
+  {
     "name": "마그마스톰",
     "type": "불꽃",
     "category": "특수",
@@ -892,6 +736,12 @@
     "type": "불꽃",
     "category": "물리",
     "power": 50
+  },
+  {
+    "name": "만나자마자",
+    "type": "벌레",
+    "category": "물리",
+    "power": 90
   },
   {
     "name": "덤벼들기",
@@ -936,16 +786,40 @@
     "power": 90
   },
   {
-    "name": "분노",
-    "type": "노말",
-    "category": "물리",
-    "power": 20
+    "name": "환상빔",
+    "type": "에스퍼",
+    "category": "특수",
+    "power": 65
   },
   {
-    "name": "로켓박치기",
+    "name": "10만볼트",
+    "type": "전기",
+    "category": "특수",
+    "power": 90
+  },
+  {
+    "name": "번개",
+    "type": "전기",
+    "category": "특수",
+    "power": 110
+  },
+  {
+    "name": "염동력",
+    "type": "에스퍼",
+    "category": "특수",
+    "power": 50
+  },
+  {
+    "name": "꿈먹기",
+    "type": "에스퍼",
+    "category": "특수",
+    "power": 100
+  },
+  {
+    "name": "트라이어택",
     "type": "노말",
-    "category": "물리",
-    "power": 130
+    "category": "특수",
+    "power": 80
   },
   {
     "name": "강철날개",
@@ -954,10 +828,46 @@
     "power": 70
   },
   {
+    "name": "미래예지",
+    "type": "에스퍼",
+    "category": "특수",
+    "power": 120
+  },
+  {
+    "name": "미스트볼",
+    "type": "에스퍼",
+    "category": "특수",
+    "power": 95
+  },
+  {
     "name": "에어커터",
     "type": "비행",
     "category": "특수",
     "power": 60
+  },
+  {
+    "name": "전격파",
+    "type": "전기",
+    "category": "특수",
+    "power": 60
+  },
+  {
+    "name": "비장의무기",
+    "type": "노말",
+    "category": "물리",
+    "power": 140
+  },
+  {
+    "name": "기습",
+    "type": "악",
+    "category": "물리",
+    "power": 70
+  },
+  {
+    "name": "파동탄",
+    "type": "격투",
+    "category": "특수",
+    "power": 80
   },
   {
     "name": "에어슬래시",
@@ -966,28 +876,40 @@
     "power": 75
   },
   {
+    "name": "사이코커터",
+    "type": "에스퍼",
+    "category": "물리",
+    "power": 70
+  },
+  {
     "name": "사념의박치기",
     "type": "에스퍼",
     "category": "물리",
     "power": 80
   },
   {
-    "name": "괴상한바람",
-    "type": "고스트",
+    "name": "차지빔",
+    "type": "전기",
     "category": "특수",
-    "power": 60
+    "power": 50
   },
   {
-    "name": "폭풍",
-    "type": "비행",
-    "category": "특수",
-    "power": 110
-  },
-  {
-    "name": "사이코팽",
+    "name": "사이코쇼크",
     "type": "에스퍼",
+    "category": "특수",
+    "power": 80
+  },
+  {
+    "name": "원수갚기",
+    "type": "노말",
     "category": "물리",
-    "power": 85
+    "power": 70
+  },
+  {
+    "name": "매지컬플레임",
+    "type": "불꽃",
+    "category": "특수",
+    "power": 75
   },
   {
     "name": "더블윙",
@@ -996,9 +918,183 @@
     "power": 40
   },
   {
-    "name": "열불내기",
-    "type": "불꽃",
+    "name": "러스터퍼지",
+    "type": "에스퍼",
+    "category": "특수",
+    "power": 95
+  },
+  {
+    "name": "전기쇼크",
+    "type": "전기",
+    "category": "특수",
+    "power": 40
+  },
+  {
+    "name": "전자포",
+    "type": "전기",
+    "category": "특수",
+    "power": 120
+  },
+  {
+    "name": "고속스핀",
+    "type": "노말",
     "category": "물리",
+    "power": 50
+  },
+  {
+    "name": "신속",
+    "type": "노말",
+    "category": "물리",
+    "power": 80
+  },
+  {
+    "name": "뛰어오르기",
+    "type": "비행",
+    "category": "물리",
+    "power": 85
+  },
+  {
+    "name": "승부굳히기",
+    "type": "악",
+    "category": "물리",
+    "power": 60
+  },
+  {
+    "name": "볼트체인지",
+    "type": "전기",
+    "category": "특수",
+    "power": 70
+  },
+  {
+    "name": "일렉트릭네트",
+    "type": "전기",
+    "category": "특수",
+    "power": 55
+  },
+  {
+    "name": "와일드볼트",
+    "type": "전기",
+    "category": "물리",
+    "power": 90
+  },
+  {
+    "name": "라이징볼트",
+    "type": "전기",
+    "category": "특수",
+    "power": 70
+  },
+  {
+    "name": "썬더프리즌",
+    "type": "전기",
+    "category": "특수",
+    "power": 80
+  },
+  {
+    "name": "썬더다이브",
+    "type": "전기",
+    "category": "물리",
+    "power": 100
+  },
+  {
+    "name": "찝기",
+    "type": "노말",
+    "category": "물리",
+    "power": 55
+  },
+  {
+    "name": "암해머",
+    "type": "격투",
+    "category": "물리",
+    "power": 100
+  },
+  {
+    "name": "얼음엄니",
+    "type": "얼음",
+    "category": "물리",
+    "power": 65
+  },
+  {
+    "name": "드래곤에너지",
+    "type": "드래곤",
+    "category": "특수",
+    "power": 150
+  },
+  {
+    "name": "로켓박치기",
+    "type": "노말",
+    "category": "물리",
+    "power": 130
+  },
+  {
+    "name": "도둑질",
+    "type": "악",
+    "category": "물리",
+    "power": 60
+  },
+  {
+    "name": "스파크",
+    "type": "전기",
+    "category": "물리",
+    "power": 65
+  },
+  {
+    "name": "시그널빔",
+    "type": "벌레",
+    "category": "특수",
     "power": 75
+  },
+  {
+    "name": "방전",
+    "type": "전기",
+    "category": "특수",
+    "power": 80
+  },
+  {
+    "name": "마그넷봄",
+    "type": "강철",
+    "category": "물리",
+    "power": 60
+  },
+  {
+    "name": "괴상한바람",
+    "type": "고스트",
+    "category": "특수",
+    "power": 60
+  },
+  {
+    "name": "속임수",
+    "type": "악",
+    "category": "물리",
+    "power": 95
+  },
+  {
+    "name": "핥기",
+    "type": "고스트",
+    "category": "물리",
+    "power": 30
+  },
+  {
+    "name": "탁류",
+    "type": "물",
+    "category": "특수",
+    "power": 90
+  },
+  {
+    "name": "눈사태",
+    "type": "얼음",
+    "category": "물리",
+    "power": 60
+  },
+  {
+    "name": "웨이브태클",
+    "type": "물",
+    "category": "물리",
+    "power": 120
+  },
+  {
+    "name": "한판내기",
+    "type": "드래곤",
+    "category": "물리",
+    "power": 80
   }
 ]

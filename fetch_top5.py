@@ -223,8 +223,11 @@ def main() -> None:
     total = len(unique_move_urls)
     
     for idx, url in enumerate(unique_move_urls, start=1):
-        if idx % 20 == 0 or idx == total:
-            print(f"기술 데이터 처리 중: {idx}/{total}")
+        # if idx % 20 == 0 or idx == total:
+            # print(f"기술 데이터 처리 중: {idx}/{total}")
+        
+        # \r로 줄 맨 앞으로 돌아가 기존 줄을 덮어쓰고, flush=True로 즉시 화면에 출력합니다.
+        print(f"\r기술 데이터 처리 중: {idx}/{total}", end="", flush=True)
         built = build_move_entry(url, move_cache)
         if not built:
             continue
